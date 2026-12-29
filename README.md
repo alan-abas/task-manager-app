@@ -89,10 +89,10 @@ npx expo start
 ## 📸 Screenshots
 
 ### Home Screen
-![Home Screen](screenshots/home.png)
+![Home Screen](components/screenshots/home.png)
 
 ### Completed Tasks
-![Completed Tasks](screenshots/completed.png)
+![Completed Tasks](components/screenshots/completed.png)
 
 
 ## 🎯 Project Goals
