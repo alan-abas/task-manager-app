@@ -1,16 +1,24 @@
 # ✨ Task Manager App
 
-A modern and minimal Task Manager mobile application built with **React Native and Expo**.
+A modern and minimal **Task Manager mobile application** built with React Native and Expo.
 
-This project helps users organize their daily activities, manage tasks, track completed work, and stay productive through a clean and simple interface.
+Task Manager helps users organize daily activities, manage tasks, track completed work, and stay productive through a clean and simple interface.
 
-## 📱 Features
+## 📱 Screenshots
+
+### Home Screen
+![Home Screen](components/screenshots/home.png)
+
+### Completed Tasks
+![Completed Tasks](components/screenshots/completed.png)
+
+## ✨ Features
 
 - ➕ **Add Tasks** — Create new tasks easily.
 - ✅ **Complete Tasks** — Mark tasks as completed.
-- 🗂️ **Completed Tasks** — Automatically move completed tasks to a separate screen.
+- 🗂️ **Completed Tasks** — View completed tasks separately.
 - 🕒 **Completion Date & Time** — See when each task was completed.
-- 🗑️ **Delete Tasks** — Remove tasks from both active and completed lists.
+- 🗑️ **Delete Tasks** — Delete tasks from active and completed lists.
 - 🎨 **Modern UI** — Clean design with a consistent color palette.
 - 📱 **Mobile Friendly** — Designed for a smooth mobile experience.
 
@@ -37,19 +45,34 @@ The application uses a soft and modern color theme.
 ## 📂 Project Structure
 
 ```text
-TaskManager/
+task-manager-app/
+│
+├── assets/
+│   ├── icon.png
+│   ├── splash-icon.png
+│   ├── favicon.png
+│   └── android-icons...
 │
 ├── components/
+│   ├── screenshots/
+│   │   ├── home.png
+│   │   └── completed.png
+│   │
 │   ├── TaskItem.js
-│   ├── TaskList.js
-│   └── CompletedList.js
+│   ├── Header.js
+│   ├── Navigation.js
+│   ├── TaskInput.js
+│   ├── CompletedList.js
+│   └── TaskList.js
 │
 ├── App.js
+├── index.js
+├── app.json
 ├── package.json
-└── README.md
+├── package-lock.json
+├── README.md
+└── LICENSE
 ```
-
-*Note: Your project may contain additional files and folders.*
 
 ## 🚀 Getting Started
 
@@ -61,10 +84,10 @@ Follow these steps to run the project locally.
 git clone YOUR_REPOSITORY_URL
 ```
 
-### 2. Open the project folder
+### 2. Navigate to the project folder
 
 ```bash
-cd TaskManager
+cd task-manager-app
 ```
 
 ### 3. Install dependencies
@@ -82,22 +105,12 @@ npx expo start
 ### 5. Run the application
 
 - Open Expo Go on your phone.
-- Scan the QR code shown in the terminal.
-- Enjoy the application!
+- Scan the QR code displayed in the terminal.
+- Wait for the application to load.
 
+## 🎯 Learning Objectives
 
-## 📸 Screenshots
-
-### Home Screen
-![Home Screen](components/screenshots/home.png)
-
-### Completed Tasks
-![Completed Tasks](components/screenshots/completed.png)
-
-
-## 🎯 Project Goals
-
-This project was created to practice and improve practical mobile development skills, including:
+This project helped me practice important mobile development concepts:
 
 - Building reusable React Native components.
 - Managing application state with `useState`.
@@ -105,7 +118,7 @@ This project was created to practice and improve practical mobile development sk
 - Rendering dynamic lists with `FlatList`.
 - Handling user interactions.
 - Organizing code into separate components.
-- Designing a consistent mobile user interface.
+- Creating a consistent mobile user interface.
 
 ## 🔮 Future Improvements
 
@@ -126,7 +139,7 @@ Interested in Mobile Development, AI, and Full-Stack Engineering.
 
 ## 📄 License
 
-This project is created for educational and portfolio purposes.
+This project is created for educational and portfolio purposes. See the [LICENSE](LICENSE) file for license details.
 
 ---
 
